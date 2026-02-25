@@ -38,3 +38,10 @@ Wähle „JARs or Directories…“.
 Füge die gewünschte .jar-Datei hinzu.
 
 Klicke auf Apply und anschließend auf OK.
+
+****E. Libs imporieren****
+import java.util.Scanner;
+import com.github.sarxos.webcam.Webcam;
+import javax.swing.*;
+import java.awt.*;
+import java.awt.image.BufferedImage;
