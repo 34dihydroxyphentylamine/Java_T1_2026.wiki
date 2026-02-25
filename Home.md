@@ -1,0 +1,40 @@
+Welcome to the Java_T1_2026 wiki!
+
+
+A. IntelliJ IDEA installieren
+
+Gehe auf folgende Webseite:
+https://www.jetbrains.com/idea/download/?section=windows
+
+Lade die Installationsdatei herunter und führe sie aus.
+
+Während der Installation alle Zusatzpakete auswählen (z. B. Kotlin, Maven usw.).
+→ Einfach alle Häkchen setzen.
+
+B. Neues Projekt anlegen
+
+Öffne IntelliJ IDEA und erstelle ein neues Java-Projekt mit dem Namen left_right.
+
+Wenn nach dem JDK gefragt wird, installiere OpenJDK Version 25 oder höher.
+
+C. Neue Klasse anlegen
+
+Klicke im Projektfenster mit der rechten Maustaste auf den Ordner src.
+
+Wähle „New → Java Class“.
+
+Gib den gewünschten Klassennamen ein.
+
+D. Dependencies (Bibliotheken) laden
+
+Gehe zu File → Project Structure → Modules.
+
+Öffne den Reiter Dependencies.
+
+Klicke auf das + Symbol.
+
+Wähle „JARs or Directories…“.
+
+Füge die gewünschte .jar-Datei hinzu.
+
+Klicke auf Apply und anschließend auf OK.
