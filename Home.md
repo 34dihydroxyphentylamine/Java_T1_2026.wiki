@@ -50,3 +50,8 @@ import com.github.sarxos.webcam.Webcam;
 import javax.swing.*;
 import java.awt.*;
 import java.awt.image.BufferedImage;
+
+ String name = JOptionPane.showInputDialog(frame, "Wie ist Dein Name?");
+        JLabel welcomeLabel = new JLabel("Hello " + name + ", nice to meet you!");
+        welcomeLabel.setFont(new Font("Arial", Font.BOLD, 16));
+        frame.add(welcomeLabel);
