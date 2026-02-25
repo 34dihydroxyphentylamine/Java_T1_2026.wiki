@@ -39,12 +39,12 @@ Füge die gewünschte .jar-Datei hinzu.
 
 Klicke auf Apply und anschließend auf OK.
 
-E. Dependencies (Stand:25.02)
+****E. Dependencies (Stand:25.02)****
 https://repo1.maven.org/maven2/com/github/sarxos/webcam-capture/0.3.12/webcam-capture-0.3.12.jar
 https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
 https://repo1.maven.org/maven2/com/nativelibs4java/bridj/0.7.0/bridj-0.7.0.jar
 
-****E. Libs imporieren****
+****F. Libs imporieren****
 import java.util.Scanner;
 import com.github.sarxos.webcam.Webcam;
 import javax.swing.*;
